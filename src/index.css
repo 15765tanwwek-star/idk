@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-serif-italic: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #02120d;
+    color: #f5ecd7;
+    font-family: var(--font-sans);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-caption {
+  font-family: var(--font-serif-italic);
+}
+
+/* Custom gilded range input */
+input[type='range'].gold-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(212, 175, 55, 0.22);
+  height: 4px;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type='range'].gold-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #fff1b8, #d4af37);
+  border: 1px solid #8a6614;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.45);
+}
+
+input[type='range'].gold-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #fff1b8, #d4af37);
+  border: 1px solid #8a6614;
+  cursor: pointer;
+}

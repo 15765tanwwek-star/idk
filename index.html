@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grand Luxury Interactive Birthday Cake</title>
+    <meta
+      name="description"
+      content="An opulent deep emerald and champagne gold 3D interactive birthday cake experience with dual-position particle morphing, Polaroid memories, and webcam hand gesture control."
+    />
+    <meta property="og:title" content="Grand Luxury Interactive Birthday Cake" />
+    <meta
+      property="og:description"
+      content="An opulent deep emerald and champagne gold 3D interactive birthday cake experience with dual-position particle morphing, Polaroid memories, and webcam hand gesture control."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var desc = Object.getOwnPropertyDescriptor(window, 'fetch');
+          if (desc && desc.get && !desc.set && desc.configurable) {
+            var currentFetch = window.fetch;
+            Object.defineProperty(window, 'fetch', {
+              configurable: true,
+              enumerable: desc.enumerable,
+              get: function () {
+                return currentFetch;
+              },
+              set: function (next) {
+                if (typeof next === 'function') currentFetch = next;
+              },
+            });
+          }
+        } catch (_) {}
+        window.addEventListener(
+          'error',
+          function (ev) {
+            if (ev && typeof ev.filename === 'string' && ev.filename.indexOf('chrome-extension://') === 0) {
+              ev.preventDefault();
+              ev.stopImmediatePropagation();
+            }
+          },
+          true
+        );
+      })();
+    </script>
+  </head>
+  <body class="bg-[#02120d] text-[#f5ecd7] antialiased selection:bg-[#d4af37]/30 selection:text-[#fff7dc]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

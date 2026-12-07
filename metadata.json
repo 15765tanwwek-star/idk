@@ -1,0 +1,6 @@
+{
+  "name": "Grand Luxury Interactive Birthday Cake",
+  "description": "An opulent deep emerald and champagne gold 3D interactive birthday cake with gift reveal, particle countdown, fireworks, hand gesture control, Happy Birthday music, and microphone candle blowing.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
